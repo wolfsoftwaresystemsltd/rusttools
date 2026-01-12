@@ -1,0 +1,286 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-1 (Architect)...",
+      "timestamp": "2026-01-11T06:43:39.385Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-2 (Implementer)...",
+      "timestamp": "2026-01-11T06:43:39.452Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing database connection and scanning indexed code...",
+      "timestamp": "2026-01-11T06:43:39.462Z"
+    },
+    {
+      "role": "system",
+      "content": "\n╔═══════════════════════════════════════╗\n║     🐺 CODEWOLF DIAGNOSTICS     ║\n╚═══════════════════════════════════════╝\n\n📁 WORKSPACE\n   1. rusttools (/home/paulc/NetBeansProjects/rusttools)\n\n💾 DATABASE CONFIG\n   Host: 127.0.0.1\n   Database: firestorm\n   Username: lone\n   Project: codewolf\n\n🔄 TRANSLATION/REWRITING MODE\n   From: c\n   To: web application with php, html and javascript\n   Source dir: /home/paulc/NetBeansProjects/firestorm/viewercode/\n   Dest dir: /home/paulc/NetBeansProjects/firestorm/wolfstorm/\n   ⚠️  Will examine source files first\n   Context: This is a rewrite of the Firestorm OpenSim/Second Life viewer from c# to a beaut...\n\n🤖 AI MODELS CONFIG\n   AI-1: local/gemini-2.5-flash\n   AI-2: local/gemini-2.5-flash\n\n🔍 CONNECTIVITY TESTS\n   ⚠️ AI-1: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n   ⚠️ AI-2: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n\n💾 DATABASE STRUCTURE & CONTENTS\n   ✅ Connection: Successful\n   📋 Database Tables (All Projects):\n      • code_entities: 17186 total records\n      • code_relationships: 9085 total records\n      • indexed_files: 1739 files\n\n   📂 SOURCE PROJECT: \"codewolf\"\n      • Entities indexed: 10038\n      • Relationships: 9085\n      • Files indexed: 1739\n\n   📑 Source Entity Types:\n      • class: 6788\n      • function: 3250\n\n   🔤 Source Languages:\n      • c: 8190 entities\n      • cpp: 1441 entities\n      • python: 338 entities\n      • r: 64 entities\n      • shell: 5 entities\n\n   ✅ Source code indexed with 10038 entities!\n\n   🎯 DESTINATION PROJECT: \"codewolf-dest\"\n      • Entities indexed: 119\n      • Relationships: 0\n      • Files indexed: 98\n\n   📑 Destination Entity Types:\n      • class: 103\n      • function: 16\n\n   🔤 Destination Languages:\n      • javascript: 104 entities\n      • php: 8 entities\n      • python: 7 entities\n\n   ✅ Destination code indexed with 119 entities!\n\n⚠️  Some systems need attention\n\nTroubleshooting:\n• Check API keys: Ctrl+, → Search \"AI Code Assistant\"\n• Verify database: sudo systemctl status mariadb\n• Run indexer: python3 code_indexer.py\n• Check logs: View > Output > CodeWolf\n• Restart diagnostics: Ctrl+Shift+P → \"Run System Diagnostics\"\n\n",
+      "timestamp": "2026-01-11T06:43:40.124Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-1 (Architect)...",
+      "timestamp": "2026-01-11T06:43:57.858Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-2 (Implementer)...",
+      "timestamp": "2026-01-11T06:43:57.871Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing database connection and scanning indexed code...",
+      "timestamp": "2026-01-11T06:43:57.886Z"
+    },
+    {
+      "role": "system",
+      "content": "\n╔═══════════════════════════════════════╗\n║     🐺 CODEWOLF DIAGNOSTICS     ║\n╚═══════════════════════════════════════╝\n\n📁 WORKSPACE\n   1. rusttools (/home/paulc/NetBeansProjects/rusttools)\n\n💾 DATABASE CONFIG\n   Host: 127.0.0.1\n   Database: firestorm\n   Username: lone\n   Project: codewolf\n\n🔄 TRANSLATION/REWRITING MODE\n   From: c\n   To: web application with php, html and javascript\n   Source dir: /home/paulc/NetBeansProjects/firestorm/viewercode/\n   Dest dir: /home/paulc/NetBeansProjects/firestorm/wolfstorm/\n   ⚠️  Will examine source files first\n   Context: This is a rewrite of the Firestorm OpenSim/Second Life viewer from c# to a beaut...\n\n🤖 AI MODELS CONFIG\n   AI-1: local/gemini-2.5-flash\n   AI-2: local/gemini-2.5-flash\n\n🔍 CONNECTIVITY TESTS\n   ⚠️ AI-1: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n   ⚠️ AI-2: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n\n💾 DATABASE STRUCTURE & CONTENTS\n   ✅ Connection: Successful\n   📋 Database Tables (All Projects):\n      • code_entities: 17186 total records\n      • code_relationships: 9085 total records\n      • indexed_files: 1739 files\n\n   📂 SOURCE PROJECT: \"codewolf\"\n      • Entities indexed: 10038\n      • Relationships: 9085\n      • Files indexed: 1739\n\n   📑 Source Entity Types:\n      • class: 6788\n      • function: 3250\n\n   🔤 Source Languages:\n      • c: 8190 entities\n      • cpp: 1441 entities\n      • python: 338 entities\n      • r: 64 entities\n      • shell: 5 entities\n\n   ✅ Source code indexed with 10038 entities!\n\n   🎯 DESTINATION PROJECT: \"codewolf-dest\"\n      • Entities indexed: 119\n      • Relationships: 0\n      • Files indexed: 98\n\n   📑 Destination Entity Types:\n      • class: 103\n      • function: 16\n\n   🔤 Destination Languages:\n      • javascript: 104 entities\n      • php: 8 entities\n      • python: 7 entities\n\n   ✅ Destination code indexed with 119 entities!\n\n⚠️  Some systems need attention\n\nTroubleshooting:\n• Check API keys: Ctrl+, → Search \"AI Code Assistant\"\n• Verify database: sudo systemctl status mariadb\n• Run indexer: python3 code_indexer.py\n• Check logs: View > Output > CodeWolf\n• Restart diagnostics: Ctrl+Shift+P → \"Run System Diagnostics\"\n\n",
+      "timestamp": "2026-01-11T06:43:57.944Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-1 (Architect)...",
+      "timestamp": "2026-01-11T06:44:10.852Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-2 (Implementer)...",
+      "timestamp": "2026-01-11T06:44:10.859Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing database connection and scanning indexed code...",
+      "timestamp": "2026-01-11T06:44:10.861Z"
+    },
+    {
+      "role": "system",
+      "content": "\n╔═══════════════════════════════════════╗\n║     🐺 CODEWOLF DIAGNOSTICS     ║\n╚═══════════════════════════════════════╝\n\n📁 WORKSPACE\n   1. rusttools (/home/paulc/NetBeansProjects/rusttools)\n\n💾 DATABASE CONFIG\n   Host: 127.0.0.1\n   Database: firestorm\n   Username: lone\n   Project: codewolf\n\n🔄 TRANSLATION/REWRITING MODE\n   From: c\n   To: web application with php, html and javascript\n   Source dir: /home/paulc/NetBeansProjects/firestorm/viewercode/\n   Dest dir: /home/paulc/NetBeansProjects/firestorm/wolfstorm/\n   ⚠️  Will examine source files first\n   Context: This is a rewrite of the Firestorm OpenSim/Second Life viewer from c# to a beaut...\n\n🤖 AI MODELS CONFIG\n   AI-1: local/gemini-2.5-flash\n   AI-2: local/gemini-2.5-flash\n\n🔍 CONNECTIVITY TESTS\n   ⚠️ AI-1: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n   ⚠️ AI-2: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n\n💾 DATABASE STRUCTURE & CONTENTS\n   ✅ Connection: Successful\n   📋 Database Tables (All Projects):\n      • code_entities: 17186 total records\n      • code_relationships: 9085 total records\n      • indexed_files: 1739 files\n\n   📂 SOURCE PROJECT: \"codewolf\"\n      • Entities indexed: 10038\n      • Relationships: 9085\n      • Files indexed: 1739\n\n   📑 Source Entity Types:\n      • class: 6788\n      • function: 3250\n\n   🔤 Source Languages:\n      • c: 8190 entities\n      • cpp: 1441 entities\n      • python: 338 entities\n      • r: 64 entities\n      • shell: 5 entities\n\n   ✅ Source code indexed with 10038 entities!\n\n   🎯 DESTINATION PROJECT: \"codewolf-dest\"\n      • Entities indexed: 119\n      • Relationships: 0\n      • Files indexed: 98\n\n   📑 Destination Entity Types:\n      • class: 103\n      • function: 16\n\n   🔤 Destination Languages:\n      • javascript: 104 entities\n      • php: 8 entities\n      • python: 7 entities\n\n   ✅ Destination code indexed with 119 entities!\n\n⚠️  Some systems need attention\n\nTroubleshooting:\n• Check API keys: Ctrl+, → Search \"AI Code Assistant\"\n• Verify database: sudo systemctl status mariadb\n• Run indexer: python3 code_indexer.py\n• Check logs: View > Output > CodeWolf\n• Restart diagnostics: Ctrl+Shift+P → \"Run System Diagnostics\"\n\n",
+      "timestamp": "2026-01-11T06:44:10.905Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-1 (Architect)...",
+      "timestamp": "2026-01-11T06:46:36.411Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-2 (Implementer)...",
+      "timestamp": "2026-01-11T06:46:36.419Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing database connection and scanning indexed code...",
+      "timestamp": "2026-01-11T06:46:36.423Z"
+    },
+    {
+      "role": "system",
+      "content": "\n╔═══════════════════════════════════════╗\n║     🐺 CODEWOLF DIAGNOSTICS     ║\n╚═══════════════════════════════════════╝\n\n📁 WORKSPACE\n   1. rusttools (/home/paulc/NetBeansProjects/rusttools)\n\n💾 DATABASE CONFIG\n   Host: 127.0.0.1\n   Database: firestorm\n   Username: lone\n   Project: codewolf\n\n🔄 TRANSLATION/REWRITING MODE\n   From: c\n   To: web application with php, html and javascript\n   Source dir: /home/paulc/NetBeansProjects/firestorm/viewercode/\n   Dest dir: /home/paulc/NetBeansProjects/firestorm/wolfstorm/\n   ⚠️  Will examine source files first\n   Context: This is a rewrite of the Firestorm OpenSim/Second Life viewer from c# to a beaut...\n\n🤖 AI MODELS CONFIG\n   AI-1: local/gemini-2.5-flash\n   AI-2: local/gemini-2.5-flash\n\n🔍 CONNECTIVITY TESTS\n   ⚠️ AI-1: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n   ⚠️ AI-2: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n\n💾 DATABASE STRUCTURE & CONTENTS\n   ✅ Connection: Successful\n   📋 Database Tables (All Projects):\n      • code_entities: 17186 total records\n      • code_relationships: 9085 total records\n      • indexed_files: 1739 files\n\n   📂 SOURCE PROJECT: \"codewolf\"\n      • Entities indexed: 10038\n      • Relationships: 9085\n      • Files indexed: 1739\n\n   📑 Source Entity Types:\n      • class: 6788\n      • function: 3250\n\n   🔤 Source Languages:\n      • c: 8190 entities\n      • cpp: 1441 entities\n      • python: 338 entities\n      • r: 64 entities\n      • shell: 5 entities\n\n   ✅ Source code indexed with 10038 entities!\n\n   🎯 DESTINATION PROJECT: \"codewolf-dest\"\n      • Entities indexed: 119\n      • Relationships: 0\n      • Files indexed: 98\n\n   📑 Destination Entity Types:\n      • class: 103\n      • function: 16\n\n   🔤 Destination Languages:\n      • javascript: 104 entities\n      • php: 8 entities\n      • python: 7 entities\n\n   ✅ Destination code indexed with 119 entities!\n\n⚠️  Some systems need attention\n\nTroubleshooting:\n• Check API keys: Ctrl+, → Search \"AI Code Assistant\"\n• Verify database: sudo systemctl status mariadb\n• Run indexer: python3 code_indexer.py\n• Check logs: View > Output > CodeWolf\n• Restart diagnostics: Ctrl+Shift+P → \"Run System Diagnostics\"\n\n",
+      "timestamp": "2026-01-11T06:46:36.469Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-1 (Architect)...",
+      "timestamp": "2026-01-11T06:54:23.519Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-2 (Implementer)...",
+      "timestamp": "2026-01-11T06:54:23.525Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing database connection and scanning indexed code...",
+      "timestamp": "2026-01-11T06:54:23.528Z"
+    },
+    {
+      "role": "system",
+      "content": "\n╔═══════════════════════════════════════╗\n║     🐺 CODEWOLF DIAGNOSTICS     ║\n╚═══════════════════════════════════════╝\n\n📁 WORKSPACE\n   1. rusttools (/home/paulc/NetBeansProjects/rusttools)\n\n💾 DATABASE CONFIG\n   Host: 127.0.0.1\n   Database: firestorm\n   Username: lone\n   Project: codewolf\n\n🔄 TRANSLATION/REWRITING MODE\n   From: c\n   To: web application with php, html and javascript\n   Source dir: /home/paulc/NetBeansProjects/firestorm/viewercode/\n   Dest dir: /home/paulc/NetBeansProjects/firestorm/wolfstorm/\n   ⚠️  Will examine source files first\n   Context: This is a rewrite of the Firestorm OpenSim/Second Life viewer from c# to a beaut...\n\n🤖 AI MODELS CONFIG\n   AI-1: local/gemini-2.5-flash\n   AI-2: local/gemini-2.5-flash\n\n🔍 CONNECTIVITY TESTS\n   ⚠️ AI-1: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n   ⚠️ AI-2: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n\n💾 DATABASE STRUCTURE & CONTENTS\n   ✅ Connection: Successful\n   📋 Database Tables (All Projects):\n      • code_entities: 17186 total records\n      • code_relationships: 9085 total records\n      • indexed_files: 1739 files\n\n   📂 SOURCE PROJECT: \"codewolf\"\n      • Entities indexed: 10038\n      • Relationships: 9085\n      • Files indexed: 1739\n\n   📑 Source Entity Types:\n      • class: 6788\n      • function: 3250\n\n   🔤 Source Languages:\n      • c: 8190 entities\n      • cpp: 1441 entities\n      • python: 338 entities\n      • r: 64 entities\n      • shell: 5 entities\n\n   ✅ Source code indexed with 10038 entities!\n\n   🎯 DESTINATION PROJECT: \"codewolf-dest\"\n      • Entities indexed: 119\n      • Relationships: 0\n      • Files indexed: 98\n\n   📑 Destination Entity Types:\n      • class: 103\n      • function: 16\n\n   🔤 Destination Languages:\n      • javascript: 104 entities\n      • php: 8 entities\n      • python: 7 entities\n\n   ✅ Destination code indexed with 119 entities!\n\n⚠️  Some systems need attention\n\nTroubleshooting:\n• Check API keys: Ctrl+, → Search \"AI Code Assistant\"\n• Verify database: sudo systemctl status mariadb\n• Run indexer: python3 code_indexer.py\n• Check logs: View > Output > CodeWolf\n• Restart diagnostics: Ctrl+Shift+P → \"Run System Diagnostics\"\n\n",
+      "timestamp": "2026-01-11T06:54:23.575Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-1 (Architect)...",
+      "timestamp": "2026-01-11T12:42:53.735Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-2 (Implementer)...",
+      "timestamp": "2026-01-11T12:42:53.745Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing database connection and scanning indexed code...",
+      "timestamp": "2026-01-11T12:42:53.749Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-1 (Architect)...",
+      "timestamp": "2026-01-11T12:42:53.780Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-2 (Implementer)...",
+      "timestamp": "2026-01-11T12:42:53.785Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing database connection and scanning indexed code...",
+      "timestamp": "2026-01-11T12:42:53.789Z"
+    },
+    {
+      "role": "system",
+      "content": "\n╔═══════════════════════════════════════╗\n║     🐺 CODEWOLF DIAGNOSTICS     ║\n╚═══════════════════════════════════════╝\n\n📁 WORKSPACE\n   1. rusttools (/home/paulc/NetBeansProjects/rusttools)\n\n💾 DATABASE CONFIG\n   Host: 127.0.0.1\n   Database: firestorm\n   Username: lone\n   Project: codewolf\n\n🔄 TRANSLATION/REWRITING MODE\n   From: c\n   To: web application with php, html and javascript\n   Source dir: /home/paulc/NetBeansProjects/firestorm/viewercode/\n   Dest dir: /home/paulc/NetBeansProjects/firestorm/wolfstorm/\n   ⚠️  Will examine source files first\n   Context: This is a rewrite of the Firestorm OpenSim/Second Life viewer from c# to a beaut...\n\n🤖 AI MODELS CONFIG\n   AI-1: local/gemini-2.5-flash\n   AI-2: local/gemini-2.5-flash\n\n🔍 CONNECTIVITY TESTS\n   ⚠️ AI-1: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n   ⚠️ AI-2: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n\n💾 DATABASE STRUCTURE & CONTENTS\n   ✅ Connection: Successful\n   📋 Database Tables (All Projects):\n      • code_entities: 17186 total records\n      • code_relationships: 9085 total records\n      • indexed_files: 1739 files\n\n   📂 SOURCE PROJECT: \"codewolf\"\n      • Entities indexed: 10038\n      • Relationships: 9085\n      • Files indexed: 1739\n\n   📑 Source Entity Types:\n      • class: 6788\n      • function: 3250\n\n   🔤 Source Languages:\n      • c: 8190 entities\n      • cpp: 1441 entities\n      • python: 338 entities\n      • r: 64 entities\n      • shell: 5 entities\n\n   ✅ Source code indexed with 10038 entities!\n\n   🎯 DESTINATION PROJECT: \"codewolf-dest\"\n      • Entities indexed: 119\n      • Relationships: 0\n      • Files indexed: 98\n\n   📑 Destination Entity Types:\n      • class: 103\n      • function: 16\n\n   🔤 Destination Languages:\n      • javascript: 104 entities\n      • php: 8 entities\n      • python: 7 entities\n\n   ✅ Destination code indexed with 119 entities!\n\n⚠️  Some systems need attention\n\nTroubleshooting:\n• Check API keys: Ctrl+, → Search \"AI Code Assistant\"\n• Verify database: sudo systemctl status mariadb\n• Run indexer: python3 code_indexer.py\n• Check logs: View > Output > CodeWolf\n• Restart diagnostics: Ctrl+Shift+P → \"Run System Diagnostics\"\n\n",
+      "timestamp": "2026-01-11T12:42:53.802Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-1 (Architect)...",
+      "timestamp": "2026-01-11T12:42:53.818Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-2 (Implementer)...",
+      "timestamp": "2026-01-11T12:42:53.827Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing database connection and scanning indexed code...",
+      "timestamp": "2026-01-11T12:42:53.831Z"
+    },
+    {
+      "role": "system",
+      "content": "\n╔═══════════════════════════════════════╗\n║     🐺 CODEWOLF DIAGNOSTICS     ║\n╚═══════════════════════════════════════╝\n\n📁 WORKSPACE\n   1. rusttools (/home/paulc/NetBeansProjects/rusttools)\n\n💾 DATABASE CONFIG\n   Host: 127.0.0.1\n   Database: firestorm\n   Username: lone\n   Project: codewolf\n\n🔄 TRANSLATION/REWRITING MODE\n   From: c\n   To: web application with php, html and javascript\n   Source dir: /home/paulc/NetBeansProjects/firestorm/viewercode/\n   Dest dir: /home/paulc/NetBeansProjects/firestorm/wolfstorm/\n   ⚠️  Will examine source files first\n   Context: This is a rewrite of the Firestorm OpenSim/Second Life viewer from c# to a beaut...\n\n🤖 AI MODELS CONFIG\n   AI-1: local/gemini-2.5-flash\n   AI-2: local/gemini-2.5-flash\n\n🔍 CONNECTIVITY TESTS\n   ⚠️ AI-1: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n   ⚠️ AI-2: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n\n💾 DATABASE STRUCTURE & CONTENTS\n   ✅ Connection: Successful\n   📋 Database Tables (All Projects):\n      • code_entities: 17186 total records\n      • code_relationships: 9085 total records\n      • indexed_files: 1739 files\n\n   📂 SOURCE PROJECT: \"codewolf\"\n      • Entities indexed: 10038\n      • Relationships: 9085\n      • Files indexed: 1739\n\n   📑 Source Entity Types:\n      • class: 6788\n      • function: 3250\n\n   🔤 Source Languages:\n      • c: 8190 entities\n      • cpp: 1441 entities\n      • python: 338 entities\n      • r: 64 entities\n      • shell: 5 entities\n\n   ✅ Source code indexed with 10038 entities!\n\n   🎯 DESTINATION PROJECT: \"codewolf-dest\"\n      • Entities indexed: 119\n      • Relationships: 0\n      • Files indexed: 98\n\n   📑 Destination Entity Types:\n      • class: 103\n      • function: 16\n\n   🔤 Destination Languages:\n      • javascript: 104 entities\n      • php: 8 entities\n      • python: 7 entities\n\n   ✅ Destination code indexed with 119 entities!\n\n⚠️  Some systems need attention\n\nTroubleshooting:\n• Check API keys: Ctrl+, → Search \"AI Code Assistant\"\n• Verify database: sudo systemctl status mariadb\n• Run indexer: python3 code_indexer.py\n• Check logs: View > Output > CodeWolf\n• Restart diagnostics: Ctrl+Shift+P → \"Run System Diagnostics\"\n\n",
+      "timestamp": "2026-01-11T12:42:53.973Z"
+    },
+    {
+      "role": "system",
+      "content": "\n╔═══════════════════════════════════════╗\n║     🐺 CODEWOLF DIAGNOSTICS     ║\n╚═══════════════════════════════════════╝\n\n📁 WORKSPACE\n   1. rusttools (/home/paulc/NetBeansProjects/rusttools)\n\n💾 DATABASE CONFIG\n   Host: 127.0.0.1\n   Database: firestorm\n   Username: lone\n   Project: codewolf\n\n🔄 TRANSLATION/REWRITING MODE\n   From: c\n   To: web application with php, html and javascript\n   Source dir: /home/paulc/NetBeansProjects/firestorm/viewercode/\n   Dest dir: /home/paulc/NetBeansProjects/firestorm/wolfstorm/\n   ⚠️  Will examine source files first\n   Context: This is a rewrite of the Firestorm OpenSim/Second Life viewer from c# to a beaut...\n\n🤖 AI MODELS CONFIG\n   AI-1: local/gemini-2.5-flash\n   AI-2: local/gemini-2.5-flash\n\n🔍 CONNECTIVITY TESTS\n   ⚠️ AI-1: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n   ⚠️ AI-2: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n\n💾 DATABASE STRUCTURE & CONTENTS\n   ✅ Connection: Successful\n   📋 Database Tables (All Projects):\n      • code_entities: 17186 total records\n      • code_relationships: 9085 total records\n      • indexed_files: 1739 files\n\n   📂 SOURCE PROJECT: \"codewolf\"\n      • Entities indexed: 10038\n      • Relationships: 9085\n      • Files indexed: 1739\n\n   📑 Source Entity Types:\n      • class: 6788\n      • function: 3250\n\n   🔤 Source Languages:\n      • c: 8190 entities\n      • cpp: 1441 entities\n      • python: 338 entities\n      • r: 64 entities\n      • shell: 5 entities\n\n   ✅ Source code indexed with 10038 entities!\n\n   🎯 DESTINATION PROJECT: \"codewolf-dest\"\n      • Entities indexed: 119\n      • Relationships: 0\n      • Files indexed: 98\n\n   📑 Destination Entity Types:\n      • class: 103\n      • function: 16\n\n   🔤 Destination Languages:\n      • javascript: 104 entities\n      • php: 8 entities\n      • python: 7 entities\n\n   ✅ Destination code indexed with 119 entities!\n\n⚠️  Some systems need attention\n\nTroubleshooting:\n• Check API keys: Ctrl+, → Search \"AI Code Assistant\"\n• Verify database: sudo systemctl status mariadb\n• Run indexer: python3 code_indexer.py\n• Check logs: View > Output > CodeWolf\n• Restart diagnostics: Ctrl+Shift+P → \"Run System Diagnostics\"\n\n",
+      "timestamp": "2026-01-11T12:42:54.013Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-1 (Architect)...",
+      "timestamp": "2026-01-11T12:42:54.515Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-2 (Implementer)...",
+      "timestamp": "2026-01-11T12:42:54.519Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing database connection and scanning indexed code...",
+      "timestamp": "2026-01-11T12:42:54.521Z"
+    },
+    {
+      "role": "system",
+      "content": "\n╔═══════════════════════════════════════╗\n║     🐺 CODEWOLF DIAGNOSTICS     ║\n╚═══════════════════════════════════════╝\n\n📁 WORKSPACE\n   1. rusttools (/home/paulc/NetBeansProjects/rusttools)\n\n💾 DATABASE CONFIG\n   Host: 127.0.0.1\n   Database: firestorm\n   Username: lone\n   Project: codewolf\n\n🔄 TRANSLATION/REWRITING MODE\n   From: c\n   To: web application with php, html and javascript\n   Source dir: /home/paulc/NetBeansProjects/firestorm/viewercode/\n   Dest dir: /home/paulc/NetBeansProjects/firestorm/wolfstorm/\n   ⚠️  Will examine source files first\n   Context: This is a rewrite of the Firestorm OpenSim/Second Life viewer from c# to a beaut...\n\n🤖 AI MODELS CONFIG\n   AI-1: local/gemini-2.5-flash\n   AI-2: local/gemini-2.5-flash\n\n🔍 CONNECTIVITY TESTS\n   ⚠️ AI-1: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n   ⚠️ AI-2: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n\n💾 DATABASE STRUCTURE & CONTENTS\n   ✅ Connection: Successful\n   📋 Database Tables (All Projects):\n      • code_entities: 17186 total records\n      • code_relationships: 9085 total records\n      • indexed_files: 1739 files\n\n   📂 SOURCE PROJECT: \"codewolf\"\n      • Entities indexed: 10038\n      • Relationships: 9085\n      • Files indexed: 1739\n\n   📑 Source Entity Types:\n      • class: 6788\n      • function: 3250\n\n   🔤 Source Languages:\n      • c: 8190 entities\n      • cpp: 1441 entities\n      • python: 338 entities\n      • r: 64 entities\n      • shell: 5 entities\n\n   ✅ Source code indexed with 10038 entities!\n\n   🎯 DESTINATION PROJECT: \"codewolf-dest\"\n      • Entities indexed: 119\n      • Relationships: 0\n      • Files indexed: 98\n\n   📑 Destination Entity Types:\n      • class: 103\n      • function: 16\n\n   🔤 Destination Languages:\n      • javascript: 104 entities\n      • php: 8 entities\n      • python: 7 entities\n\n   ✅ Destination code indexed with 119 entities!\n\n⚠️  Some systems need attention\n\nTroubleshooting:\n• Check API keys: Ctrl+, → Search \"AI Code Assistant\"\n• Verify database: sudo systemctl status mariadb\n• Run indexer: python3 code_indexer.py\n• Check logs: View > Output > CodeWolf\n• Restart diagnostics: Ctrl+Shift+P → \"Run System Diagnostics\"\n\n",
+      "timestamp": "2026-01-11T12:42:54.557Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-1 (Architect)...",
+      "timestamp": "2026-01-11T12:46:25.770Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-2 (Implementer)...",
+      "timestamp": "2026-01-11T12:46:25.779Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing database connection and scanning indexed code...",
+      "timestamp": "2026-01-11T12:46:25.783Z"
+    },
+    {
+      "role": "system",
+      "content": "\n╔═══════════════════════════════════════╗\n║     🐺 CODEWOLF DIAGNOSTICS     ║\n╚═══════════════════════════════════════╝\n\n📁 WORKSPACE\n   1. rusttools (/home/paulc/NetBeansProjects/rusttools)\n\n💾 DATABASE CONFIG\n   Host: 127.0.0.1\n   Database: firestorm\n   Username: lone\n   Project: codewolf\n\n🔄 TRANSLATION/REWRITING MODE\n   From: c\n   To: web application with php, html and javascript\n   Source dir: /home/paulc/NetBeansProjects/firestorm/viewercode/\n   Dest dir: /home/paulc/NetBeansProjects/firestorm/wolfstorm/\n   ⚠️  Will examine source files first\n   Context: This is a rewrite of the Firestorm OpenSim/Second Life viewer from c# to a beaut...\n\n🤖 AI MODELS CONFIG\n   AI-1: local/gemini-2.5-flash\n   AI-2: local/gemini-2.5-flash\n\n🔍 CONNECTIVITY TESTS\n   ⚠️ AI-1: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n   ⚠️ AI-2: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n\n💾 DATABASE STRUCTURE & CONTENTS\n   ✅ Connection: Successful\n   📋 Database Tables (All Projects):\n      • code_entities: 17186 total records\n      • code_relationships: 9085 total records\n      • indexed_files: 1739 files\n\n   📂 SOURCE PROJECT: \"codewolf\"\n      • Entities indexed: 10038\n      • Relationships: 9085\n      • Files indexed: 1739\n\n   📑 Source Entity Types:\n      • class: 6788\n      • function: 3250\n\n   🔤 Source Languages:\n      • c: 8190 entities\n      • cpp: 1441 entities\n      • python: 338 entities\n      • r: 64 entities\n      • shell: 5 entities\n\n   ✅ Source code indexed with 10038 entities!\n\n   🎯 DESTINATION PROJECT: \"codewolf-dest\"\n      • Entities indexed: 119\n      • Relationships: 0\n      • Files indexed: 98\n\n   📑 Destination Entity Types:\n      • class: 103\n      • function: 16\n\n   🔤 Destination Languages:\n      • javascript: 104 entities\n      • php: 8 entities\n      • python: 7 entities\n\n   ✅ Destination code indexed with 119 entities!\n\n⚠️  Some systems need attention\n\nTroubleshooting:\n• Check API keys: Ctrl+, → Search \"AI Code Assistant\"\n• Verify database: sudo systemctl status mariadb\n• Run indexer: python3 code_indexer.py\n• Check logs: View > Output > CodeWolf\n• Restart diagnostics: Ctrl+Shift+P → \"Run System Diagnostics\"\n\n",
+      "timestamp": "2026-01-11T12:46:25.827Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-1 (Architect)...",
+      "timestamp": "2026-01-12T06:57:22.684Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-2 (Implementer)...",
+      "timestamp": "2026-01-12T06:57:22.726Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing database connection and scanning indexed code...",
+      "timestamp": "2026-01-12T06:57:22.748Z"
+    },
+    {
+      "role": "system",
+      "content": "\n╔═══════════════════════════════════════╗\n║     🐺 CODEWOLF DIAGNOSTICS     ║\n╚═══════════════════════════════════════╝\n\n📁 WORKSPACE\n   1. rusttools (/home/paulc/NetBeansProjects/rusttools)\n\n💾 DATABASE CONFIG\n   Host: 127.0.0.1\n   Database: firestorm\n   Username: lone\n   Project: codewolf\n\n🔄 TRANSLATION/REWRITING MODE\n   From: c\n   To: web application with php, html and javascript\n   Source dir: /home/paulc/NetBeansProjects/firestorm/viewercode/\n   Dest dir: /home/paulc/NetBeansProjects/firestorm/wolfstorm/\n   ⚠️  Will examine source files first\n   Context: This is a rewrite of the Firestorm OpenSim/Second Life viewer from c# to a beaut...\n\n🤖 AI MODELS CONFIG\n   AI-1: local/gemini-2.5-flash\n   AI-2: local/gemini-2.5-flash\n\n🔍 CONNECTIVITY TESTS\n   ⚠️ AI-1: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n   ⚠️ AI-2: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n\n💾 DATABASE STRUCTURE & CONTENTS\n   ✅ Connection: Successful\n   📋 Database Tables (All Projects):\n      • code_entities: 17186 total records\n      • code_relationships: 9085 total records\n      • indexed_files: 1739 files\n\n   📂 SOURCE PROJECT: \"codewolf\"\n      • Entities indexed: 10038\n      • Relationships: 9085\n      • Files indexed: 1739\n\n   📑 Source Entity Types:\n      • class: 6788\n      • function: 3250\n\n   🔤 Source Languages:\n      • c: 8190 entities\n      • cpp: 1441 entities\n      • python: 338 entities\n      • r: 64 entities\n      • shell: 5 entities\n\n   ✅ Source code indexed with 10038 entities!\n\n   🎯 DESTINATION PROJECT: \"codewolf-dest\"\n      • Entities indexed: 119\n      • Relationships: 0\n      • Files indexed: 98\n\n   📑 Destination Entity Types:\n      • class: 103\n      • function: 16\n\n   🔤 Destination Languages:\n      • javascript: 104 entities\n      • php: 8 entities\n      • python: 7 entities\n\n   ✅ Destination code indexed with 119 entities!\n\n⚠️  Some systems need attention\n\nTroubleshooting:\n• Check API keys: Ctrl+, → Search \"AI Code Assistant\"\n• Verify database: sudo systemctl status mariadb\n• Run indexer: python3 code_indexer.py\n• Check logs: View > Output > CodeWolf\n• Restart diagnostics: Ctrl+Shift+P → \"Run System Diagnostics\"\n\n",
+      "timestamp": "2026-01-12T06:57:23.020Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-1 (Architect)...",
+      "timestamp": "2026-01-12T07:01:17.148Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-2 (Implementer)...",
+      "timestamp": "2026-01-12T07:01:17.154Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing database connection and scanning indexed code...",
+      "timestamp": "2026-01-12T07:01:17.156Z"
+    },
+    {
+      "role": "system",
+      "content": "\n╔═══════════════════════════════════════╗\n║     🐺 CODEWOLF DIAGNOSTICS     ║\n╚═══════════════════════════════════════╝\n\n📁 WORKSPACE\n   1. rusttools (/home/paulc/NetBeansProjects/rusttools)\n\n💾 DATABASE CONFIG\n   Host: 127.0.0.1\n   Database: firestorm\n   Username: lone\n   Project: codewolf\n\n🔄 TRANSLATION/REWRITING MODE\n   From: c\n   To: web application with php, html and javascript\n   Source dir: /home/paulc/NetBeansProjects/firestorm/viewercode/\n   Dest dir: /home/paulc/NetBeansProjects/firestorm/wolfstorm/\n   ⚠️  Will examine source files first\n   Context: This is a rewrite of the Firestorm OpenSim/Second Life viewer from c# to a beaut...\n\n🤖 AI MODELS CONFIG\n   AI-1: local/gemini-2.5-flash\n   AI-2: local/gemini-2.5-flash\n\n🔍 CONNECTIVITY TESTS\n   ⚠️ AI-1: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n   ⚠️ AI-2: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n\n💾 DATABASE STRUCTURE & CONTENTS\n   ✅ Connection: Successful\n   📋 Database Tables (All Projects):\n      • code_entities: 17186 total records\n      • code_relationships: 9085 total records\n      • indexed_files: 1739 files\n\n   📂 SOURCE PROJECT: \"codewolf\"\n      • Entities indexed: 10038\n      • Relationships: 9085\n      • Files indexed: 1739\n\n   📑 Source Entity Types:\n      • class: 6788\n      • function: 3250\n\n   🔤 Source Languages:\n      • c: 8190 entities\n      • cpp: 1441 entities\n      • python: 338 entities\n      • r: 64 entities\n      • shell: 5 entities\n\n   ✅ Source code indexed with 10038 entities!\n\n   🎯 DESTINATION PROJECT: \"codewolf-dest\"\n      • Entities indexed: 119\n      • Relationships: 0\n      • Files indexed: 98\n\n   📑 Destination Entity Types:\n      • class: 103\n      • function: 16\n\n   🔤 Destination Languages:\n      • javascript: 104 entities\n      • php: 8 entities\n      • python: 7 entities\n\n   ✅ Destination code indexed with 119 entities!\n\n⚠️  Some systems need attention\n\nTroubleshooting:\n• Check API keys: Ctrl+, → Search \"AI Code Assistant\"\n• Verify database: sudo systemctl status mariadb\n• Run indexer: python3 code_indexer.py\n• Check logs: View > Output > CodeWolf\n• Restart diagnostics: Ctrl+Shift+P → \"Run System Diagnostics\"\n\n",
+      "timestamp": "2026-01-12T07:01:17.183Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-1 (Architect)...",
+      "timestamp": "2026-01-12T07:01:27.379Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-2 (Implementer)...",
+      "timestamp": "2026-01-12T07:01:27.384Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing database connection and scanning indexed code...",
+      "timestamp": "2026-01-12T07:01:27.386Z"
+    },
+    {
+      "role": "system",
+      "content": "\n╔═══════════════════════════════════════╗\n║     🐺 CODEWOLF DIAGNOSTICS     ║\n╚═══════════════════════════════════════╝\n\n📁 WORKSPACE\n   1. rusttools (/home/paulc/NetBeansProjects/rusttools)\n\n💾 DATABASE CONFIG\n   Host: 127.0.0.1\n   Database: firestorm\n   Username: lone\n   Project: codewolf\n\n🔄 TRANSLATION/REWRITING MODE\n   From: c\n   To: web application with php, html and javascript\n   Source dir: /home/paulc/NetBeansProjects/firestorm/viewercode/\n   Dest dir: /home/paulc/NetBeansProjects/firestorm/wolfstorm/\n   ⚠️  Will examine source files first\n   Context: This is a rewrite of the Firestorm OpenSim/Second Life viewer from c# to a beaut...\n\n🤖 AI MODELS CONFIG\n   AI-1: local/gemini-2.5-flash\n   AI-2: local/gemini-2.5-flash\n\n🔍 CONNECTIVITY TESTS\n   ⚠️ AI-1: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n   ⚠️ AI-2: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n\n💾 DATABASE STRUCTURE & CONTENTS\n   ✅ Connection: Successful\n   📋 Database Tables (All Projects):\n      • code_entities: 17186 total records\n      • code_relationships: 9085 total records\n      • indexed_files: 1739 files\n\n   📂 SOURCE PROJECT: \"codewolf\"\n      • Entities indexed: 10038\n      • Relationships: 9085\n      • Files indexed: 1739\n\n   📑 Source Entity Types:\n      • class: 6788\n      • function: 3250\n\n   🔤 Source Languages:\n      • c: 8190 entities\n      • cpp: 1441 entities\n      • python: 338 entities\n      • r: 64 entities\n      • shell: 5 entities\n\n   ✅ Source code indexed with 10038 entities!\n\n   🎯 DESTINATION PROJECT: \"codewolf-dest\"\n      • Entities indexed: 119\n      • Relationships: 0\n      • Files indexed: 98\n\n   📑 Destination Entity Types:\n      • class: 103\n      • function: 16\n\n   🔤 Destination Languages:\n      • javascript: 104 entities\n      • php: 8 entities\n      • python: 7 entities\n\n   ✅ Destination code indexed with 119 entities!\n\n⚠️  Some systems need attention\n\nTroubleshooting:\n• Check API keys: Ctrl+, → Search \"AI Code Assistant\"\n• Verify database: sudo systemctl status mariadb\n• Run indexer: python3 code_indexer.py\n• Check logs: View > Output > CodeWolf\n• Restart diagnostics: Ctrl+Shift+P → \"Run System Diagnostics\"\n\n",
+      "timestamp": "2026-01-12T07:01:27.413Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-1 (Architect)...",
+      "timestamp": "2026-01-12T07:02:00.773Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing AI-2 (Implementer)...",
+      "timestamp": "2026-01-12T07:02:00.777Z"
+    },
+    {
+      "role": "system",
+      "content": "🔍 Testing database connection and scanning indexed code...",
+      "timestamp": "2026-01-12T07:02:00.780Z"
+    },
+    {
+      "role": "system",
+      "content": "\n╔═══════════════════════════════════════╗\n║     🐺 CODEWOLF DIAGNOSTICS     ║\n╚═══════════════════════════════════════╝\n\n📁 WORKSPACE\n   1. rusttools (/home/paulc/NetBeansProjects/rusttools)\n\n💾 DATABASE CONFIG\n   Host: 127.0.0.1\n   Database: firestorm\n   Username: lone\n   Project: codewolf\n\n🔄 TRANSLATION/REWRITING MODE\n   From: c\n   To: web application with php, html and javascript\n   Source dir: /home/paulc/NetBeansProjects/firestorm/viewercode/\n   Dest dir: /home/paulc/NetBeansProjects/firestorm/wolfstorm/\n   ⚠️  Will examine source files first\n   Context: This is a rewrite of the Firestorm OpenSim/Second Life viewer from c# to a beaut...\n\n🤖 AI MODELS CONFIG\n   AI-1: local/gemini-2.5-flash\n   AI-2: local/gemini-2.5-flash\n\n🔍 CONNECTIVITY TESTS\n   ⚠️ AI-1: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n   ⚠️ AI-2: Error: Ollama/Local AI request failed: Ollama request failed: Not Found\n\nPossible causes:\n• Ollama server not running (start with: ollama serve)\n• Incorrect host URL in settings\n• Model not pulled (run: ollama pull <model>)\n• Network connectivity issues\n• Port conflict or firewall blocking\n\nCheck settings: AI-1/AI-2 Provider and Local AI Host\n\n💾 DATABASE STRUCTURE & CONTENTS\n   ✅ Connection: Successful\n   📋 Database Tables (All Projects):\n      • code_entities: 17186 total records\n      • code_relationships: 9085 total records\n      • indexed_files: 1739 files\n\n   📂 SOURCE PROJECT: \"codewolf\"\n      • Entities indexed: 10038\n      • Relationships: 9085\n      • Files indexed: 1739\n\n   📑 Source Entity Types:\n      • class: 6788\n      • function: 3250\n\n   🔤 Source Languages:\n      • c: 8190 entities\n      • cpp: 1441 entities\n      • python: 338 entities\n      • r: 64 entities\n      • shell: 5 entities\n\n   ✅ Source code indexed with 10038 entities!\n\n   🎯 DESTINATION PROJECT: \"codewolf-dest\"\n      • Entities indexed: 119\n      • Relationships: 0\n      • Files indexed: 98\n\n   📑 Destination Entity Types:\n      • class: 103\n      • function: 16\n\n   🔤 Destination Languages:\n      • javascript: 104 entities\n      • php: 8 entities\n      • python: 7 entities\n\n   ✅ Destination code indexed with 119 entities!\n\n⚠️  Some systems need attention\n\nTroubleshooting:\n• Check API keys: Ctrl+, → Search \"AI Code Assistant\"\n• Verify database: sudo systemctl status mariadb\n• Run indexer: python3 code_indexer.py\n• Check logs: View > Output > CodeWolf\n• Restart diagnostics: Ctrl+Shift+P → \"Run System Diagnostics\"\n\n",
+      "timestamp": "2026-01-12T07:02:00.823Z"
+    }
+  ],
+  "context": null,
+  "lastUpdated": "2026-01-12T07:02:00.824Z"
+}

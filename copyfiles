@@ -1,0 +1,72 @@
+#!/bin/bash
+
+# Deploy periodic-file-cleaner to all servers
+
+BINARY="target/x86_64-unknown-linux-musl/release/periodic-file-cleaner"
+SCRIPT="run_cleaner.sh"
+
+if [ ! -f "$BINARY" ]; then
+    echo "Error: Binary not found at $BINARY"
+    echo "Run: cargo build --release --target x86_64-unknown-linux-musl"
+    exit 1
+fi
+
+if [ ! -f "$SCRIPT" ]; then
+    echo "Error: Script not found at $SCRIPT"
+    exit 1
+fi
+
+echo "Deploying $BINARY and $SCRIPT to servers..."
+echo ""
+
+# Define servers
+SERVERS=(
+    "regions9"
+    "regions17"
+    "regions90"
+    "regions51"
+    "regions95"
+    "regions80"
+    "regions11"
+)
+
+FAILED=0
+
+for server in "${SERVERS[@]}"; do
+    echo "Deploying to $server.wolfterritories.org..."
+    if scp -p "$BINARY" "$SCRIPT" "wolfgrid1@${server}.wolfterritories.org:/home/wolfgrid1/assetcache/"; then
+        echo "  ✓ Files copied"
+        # Make binary executable
+        if ssh "wolfgrid1@${server}.wolfterritories.org" "chmod +x /home/wolfgrid1/assetcache/periodic-file-cleaner /home/wolfgrid1/assetcache/run_cleaner.sh"; then
+            echo "  ✓ Made executable"
+        else
+            echo "  ✗ Failed to set permissions"
+            ((FAILED++))
+        fi
+    else
+        echo "  ✗ Failed to copy files"
+        ((FAILED++))
+    fi
+    echo ""
+done
+
+# Copy to local backup location
+echo "Copying to local backup location..."
+if cp -p "$BINARY" "$SCRIPT" /mnt/backups/lonescripts/; then
+    chmod +x /mnt/backups/lonescripts/periodic-file-cleaner /mnt/backups/lonescripts/run_cleaner.sh
+    echo "  ✓ Success"
+else
+    echo "  ✗ Failed"
+    ((FAILED++))
+fi
+
+echo ""
+echo "Deployment complete!"
+if [ $FAILED -gt 0 ]; then
+    echo "Warning: $FAILED deployments failed"
+    exit 1
+else
+    echo "All deployments successful!"
+fi 
+
+
